@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">QuizAppV1</string>
+
+    <string name="question_android">¿Es Android el sistema operativo móvil más usado en el mundo?</string>
+    <string name="question_ocean">¿El Océano Pacífico es el más grande del mundo?</string>
+    <string name="question_earth_shape">¿La Tierra es completamente redonda?</string>
+    <string name="question_amazon">¿El río Amazonas es el más largo del mundo?</string>
+    <string name="question_light_speed">¿La velocidad de la luz es constante en el vacío?</string>
+
+
+    <string name="true_button_text">Verdadero</string>
+    <string name="false_button_text">Falso</string>
+    <string name="next_button_text">Siguiente</string>
+    <string name="prev_button_text">Anterior</string>
+
+
+    <string name="correct_toast">¡Correcto!</string>
+    <string name="incorrect_toast">Incorrecto.</string>
+    <string name="no_more_questions_toast">No hay más preguntas.</string>
+    <string name="no_prev_questions_toast">Esta es la primera pregunta.</string>
+
+</resources>
